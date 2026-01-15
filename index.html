@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Graduation Photoshoot</title>
+
+<!-- Font đẹp -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  height:100vh;
+  font-family:'Montserrat',sans-serif;
+  background:
+    linear-gradient(rgba(0,35,60,0.65),rgba(0,35,60,0.85)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* ===== CARD ===== */
+.card{
+  position:relative;
+  width:320px;
+  padding:30px 35px 50px;
+  text-align:center;
+  color:#fff;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(12px);
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,0.25);
+  box-shadow:0 25px 50px rgba(0,0,0,0.45);
+  z-index:2;
+}
+
+.invite{
+  font-size:12px;
+  letter-spacing:2px;
+  opacity:.8;
+}
+
+/* ===== TITLE GLOW ===== */
+.title{
+  font-family:'Great Vibes',cursive;
+  font-size:38px;
+  line-height:1.15;
+  margin:10px 0;
+  animation: glow 3s infinite alternate;
+}
+
+/* Nhấp nháy 2 màu */
+@keyframes glow{
+  0%{
+    color:#8be9ff;
+    text-shadow:0 0 8px rgba(139,233,255,.8);
+  }
+  100%{
+    color:#ffe7a0;
+    text-shadow:0 0 14px rgba(255,231,160,.9);
+  }
+}
+
+.line{
+  width:60px;
+  height:1px;
+  background:rgba(255,255,255,.6);
+  margin:14px auto;
+}
+
+.name{
+  font-family:'Great Vibes',cursive;
+  font-size:22px;
+  margin-bottom:20px;
+  animation: nameGlow 4s infinite alternate;
+}
+
+@keyframes nameGlow{
+  0%{color:#ffffff;}
+  100%{color:#ccefff;}
+}
+
+.info{
+  display:flex;
+  justify-content:space-between;
+  font-size:13px;
+  margin-top:10px;
+}
+
+.info div{width:30%;}
+
+.label{
+  font-size:11px;
+  opacity:.7;
+}
+
+.place{
+  margin-top:18px;
+  font-size:13px;
+  opacity:.85;
+}
+
+/* ===== WAVES ===== */
+.wave{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:200%;
+  height:120px;
+  background:rgba(255,255,255,0.25);
+  border-radius:100% 100% 0 0;
+  animation: waveMove 8s linear infinite;
+}
+
+.wave.wave2{
+  bottom:-20px;
+  opacity:.35;
+  animation-duration:12s;
+}
+
+@keyframes waveMove{
+  0%{transform:translateX(0);}
+  100%{transform:translateX(-50%);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="invite">YOU'RE INVITED TO</div>
+
+  <div class="title">
+    Graduation<br>Photoshoot
+  </div>
+
+  <div class="line"></div>
+
+  <div class="name">Hoàng Minh Hiếu</div>
+
+  <div class="info">
+    <div>
+      <div class="label">DATE</div>
+      <div>18.01</div>
+    </div>
+    <div>
+      <div class="label">TIME</div>
+      <div>10:00</div>
+    </div>
+    <div>
+      <div class="label">YEAR</div>
+      <div>2026</div>
+    </div>
+  </div>
+
+  <div class="place">📍 Trường THCS Xuân Hòa</div>
+
+  <!-- Waves -->
+  <div class="wave"></div>
+  <div class="wave wave2"></div>
+</div>
+
+</body>
+</html>
